@@ -1,0 +1,6 @@
+.event-card { padding: 22px; border: 1px solid var(--border); border-radius: 16px; background: var(--surface-soft); }
+.event-card h2 { margin: 8px 0; font-size: 1.35rem; }
+.event-card p { color: var(--text-muted); line-height: 1.65; }
+.event-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.event-choice { padding: 11px 15px; border: 1px solid var(--border); border-radius: 9px; background: #21344a; color: #edf2f7; }
+.event-choice:hover { border-color: var(--accent); }
