@@ -1,0 +1,9 @@
+.dashboard { display: grid; gap: 20px; }
+.dashboard-header { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 12px; }
+.dashboard-header h1 { margin: 8px 0 0; font-size: clamp(2rem, 5vw, 3.4rem); }
+.character-card, .stat-card { border: 1px solid var(--border); border-radius: 16px; background: var(--surface); padding: 20px; }
+.character-card { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px; }
+.character-meta { color: var(--text-muted); }
+.stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 12px; }
+.stat-card strong { display: block; margin-top: 8px; font-size: 1.5rem; }
+.stat-card span { color: var(--text-muted); font-size: .8rem; }
