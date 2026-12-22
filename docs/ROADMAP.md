@@ -15,7 +15,7 @@
 
 ### Fase 1 — Fundação do jogo
 
-- [ ] 1. Estrutura do projeto: HTML, CSS, JavaScript e diretórios de recursos.
+- [x] 1. Estrutura do projeto: HTML, CSS, JavaScript e diretórios de recursos.
 - [ ] 2. Controlador principal e inicialização do jogo.
 - [ ] 3. Estado central da vida e gerenciamento dos dados.
 - [ ] 4. Sistema de vidas: iniciar, criar, continuar e encerrar uma vida.
